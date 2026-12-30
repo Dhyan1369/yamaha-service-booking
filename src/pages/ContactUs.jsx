@@ -263,12 +263,8 @@ export default function ContactUs() {
 
               <div className="divide-y divide-border-subtle text-xs">
                 <div className="py-2.5 flex items-center justify-between">
-                  <span className="font-semibold text-heading">Tuesday – Saturday</span>
+                  <span className="font-semibold text-heading">Tuesday – Sunday</span>
                   <span className="font-mono text-brandPrimary font-bold">8:00 AM – 5:30 PM</span>
-                </div>
-                <div className="py-2.5 flex items-center justify-between">
-                  <span className="font-semibold text-white text-xs">Sunday</span>
-                  <span className="font-mono font-bold text-xs" style={{ color: '#fbbf24' }}>8:30 AM – 1:30 PM</span>
                 </div>
                 <div className="py-2.5 flex items-center justify-between">
                   <span className="font-semibold text-red-500">Monday</span>

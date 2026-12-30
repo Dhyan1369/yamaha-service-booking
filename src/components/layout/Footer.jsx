@@ -88,8 +88,7 @@ export default function Footer() {
               {t('footer.workingHours')}
             </h4>
             <ul className="space-y-2 text-xs" style={{ color: 'var(--text-muted)' }}>
-              <li>{t('footer.monSat')}</li>
-              <li>{t('footer.sunday')}</li>
+              <li>{t('footer.tueSun')}</li>
               <li className="mt-2" style={{ color: '#fbbf24' }}>
                 {t('footer.holidayNote')}
               </li>
